@@ -209,23 +209,29 @@ A team minor project focused on AI-assisted CCTV video analysis and information 
 ## 📈 Contribution Graph
 
 <div align="center">
-<img
-  src="https://gitshine.com/graph?username=param004&bg_color=0D1117&color=00D9FF&line=0891B2&point=FFFFFF&area=true&hide_border=true"
-  width="100%"
-  alt="Contribution Graph"
-/>
+
+<a href="https://github.com/param004">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=param004"
+       alt="Visit my GitHub contribution activity"
+       width="100%" />
+</a>
+
 </div>
 
 
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements
 
 <div align="center">
-<img
-  src="https://gitshine.com/trophy?username=param004&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
-  width="100%"
-  alt="GitHub Trophies"
-/>
+
+### Explore My GitHub Profile
+
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-00D9FF?style=for-the-badge&logo=github)](https://github.com/param004?tab=repositories)
+
+[![Followers](https://img.shields.io/badge/Connect-Follow%20Me-0891B2?style=for-the-badge&logo=github)](https://github.com/param004?tab=followers)
+
+[![Projects](https://img.shields.io/badge/Explore-My%20Projects-00D9FF?style=for-the-badge&logo=github)](https://github.com/param004)
+
 </div>
 
 
