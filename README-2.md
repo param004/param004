@@ -1,23 +1,26 @@
+# Param Pambhar — GitHub Profile README
 
-<div align="center">
+\<div align="center">
 
-<img src="./assets/profile-banner.png" width="100%" alt="Param Pambhar Developer Banner" />
+\<img src="./assets/profile-banner.png" width="100%" alt="Param Pambhar Developer Banner" />
 
-<img src="./assets/coding-intro.gif" width="88%" alt="Animated Coding Introduction" />
+\<img src="./assets/coding-intro.gif" width="88%" alt="Coding Introduction" />
 
 ### ☁️ Building Practical Full Stack Applications
+
 ### 🚀 MERN Stack | React | Python | JavaScript
+
 ### 🔐 Creating Responsive and User-Focused Applications
 
-[![Profile Views](https://komarev.com/ghpvc/?username=param004&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge)](https://github.com/param004)
-[![Followers](https://img.shields.io/github/followers/param004?label=FOLLOWERS&style=for-the-badge&color=0891B2&labelColor=0D1117)](https://github.com/param004?tab=followers)
-[![Stars](https://img.shields.io/github/stars/param004?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=00D9FF&labelColor=0D1117)](https://github.com/param004?tab=repositories)
+
+\
+
 
 [🌐 PORTFOLIO](https://parampambhar.netlify.app) |
 [◉ GITHUB](https://github.com/param004) |
 [LINKEDIN](https://www.linkedin.com/in/param-pambhar-75b404284/)
 
-</div>
+\</div>
 
 ---
 
@@ -65,44 +68,42 @@ I'm a Computer Science and Engineering student at **CHARUSAT University**. I enj
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,javascript](https://skillicons.dev/icons?i=c,cpp,java,python,javascript)" />
+\</p>
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,vite" />
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,bootstrap,vite](https://skillicons.dev/icons?i=html,css,react,bootstrap,vite)" /> \</p>
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,php" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,php](https://skillicons.dev/icons?i=nodejs,php)" />
+\</p>
 
 ### Database & Authentication
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
+\</p>
 
-![JWT](https://img.shields.io/badge/JWT-Authentication-00D9FF?style=for-the-badge&logo=jsonwebtokens)
-![bcrypt](https://img.shields.io/badge/bcrypt-Password%20Hashing-0891B2?style=for-the-badge)
+\
+
 
 ### Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vercel,netlify](https://skillicons.dev/icons?i=git,github,vercel,netlify)" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🛍️ Herb & Veda
 
@@ -119,9 +120,9 @@ An e-commerce platform designed to support online store operations.
 
 **Tech Stack:** MERN Stack
 
-</td>
+\</td>
 
-<td width="50%" valign="top">
+\<td width="50%" valign="top">
 
 ### 🚰 POP-UP Drain Assembly
 
@@ -137,13 +138,13 @@ An interactive product showcase for presenting a POP-UP drain assembly.
 
 **Tech Stack:** React, Vite, Tailwind CSS
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github)](https://github.com/param004/POP-UP-Drain-Assembly)
 
-</td>
-</tr>
 
-<tr>
-<td colspan="2">
+\</td>
+\</tr>
+
+\<tr>
+\<td colspan="2">
 
 ### 🎥 VisionCCTV
 
@@ -159,11 +160,11 @@ A team minor project focused on AI-assisted CCTV video analysis and information 
 
 **Tech Stack:** Python, YOLOv8, FaceNet, CLIP, OpenCV, FastAPI, Next.js
 
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github)](https://github.com/darshan2644/visioncctv)
 
-</td>
-</tr>
-</table>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -193,60 +194,70 @@ A team minor project focused on AI-assisted CCTV video analysis and information 
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=param004&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3&rank_icon=github" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=param004&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3&rank_icon=github](https://github-readme-stats.vercel.app/api?username=param004\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=00D9FF\&text_color=E6EDF3\&rank_icon=github)" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=param004&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=param004&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3](https://github-readme-stats.vercel.app/api/top-langs/?username=param004\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=E6EDF3)" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=param004&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=param004&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=param004\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF\&sideLabels=E6EDF3\&dates=8B949E\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" />
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Graph
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=param004&bg_color=0D1117&color=00D9FF&line=0891B2&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Graph" />
+\<img
+src="[https://ghchart.rshah.org/00D9FF/param004](https://ghchart.rshah.org/00D9FF/param004)"
+alt="Param Pambhar GitHub Contribution Graph"
+width="100%"
+/>
 
-</div>
+\</div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements & Statistics
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://gitshine.com/trophy?username=param004&theme=onestar&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" />
 
-</div>
+
+
+
+
+
+
+
+\</div>
 
 ---
 
 ## 💭 Dev Quote of the Day
 
-<div align="center">
+\<div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote" />
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=dark)" alt="Developer Quote" />
 
-</div>
+\</div>
 
 ---
 
 ## 💙 Thanks for Stopping By!
 
-<div align="center">
+\<div align="center">
 
 ### Let's keep learning, building, and creating meaningful things.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F)](https://parampambhar.netlify.app)
 
-[![GitHub](https://img.shields.io/badge/GITHUB-171923?style=for-the-badge&logo=github&logoColor=white)](https://github.com/param004)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/param-pambhar-75b404284/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:123B5D&height=100&section=footer" width="100%" />
 
-</div>
+
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:123B5D&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:123B5D\&height=100\&section=footer)" width="100%" />
+
+\</div>
