@@ -208,33 +208,35 @@ A team minor project focused on AI-assisted CCTV video analysis and information 
 
 ## 📈 Contribution Graph
 
-\<div align="center">
-
-\<img
-src="[https://ghchart.rshah.org/00D9FF/param004](https://ghchart.rshah.org/00D9FF/param004)"
-alt="Param Pambhar GitHub Contribution Graph"
-width="100%"
+<div align="center">
+<img
+  src="https://gitshine.com/graph?username=param004&bg_color=0D1117&color=00D9FF&line=0891B2&point=FFFFFF&area=true&hide_border=true"
+  width="100%"
+  alt="Contribution Graph"
 />
-
-\</div>
-
----
-
-## 🏆 GitHub Achievements & Statistics
-
-\<div align="center">
+</div>
 
 
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+<img
+  src="https://gitshine.com/trophy?username=param004&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
+  width="100%"
+  alt="GitHub Trophies"
+/>
+</div>
 
 
 
 
 
 
-\</div>
 
----
+
+
+
 
 ## 💭 Dev Quote of the Day
 
